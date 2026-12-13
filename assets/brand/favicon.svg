@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><metadata id="wos-credits"><x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:tiff="http://ns.adobe.com/tiff/1.0/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"><dc:creator><rdf:Seq><rdf:li>Ways of Seeing</rdf:li></rdf:Seq></dc:creator><tiff:Artist>Ways of Seeing</tiff:Artist><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">Ways of Seeing</rdf:li></rdf:Alt></dc:rights><photoshop:Credit>Ways of Seeing</photoshop:Credit></rdf:Description></rdf:RDF></x:xmpmeta></metadata><defs>
-    <linearGradient id="favEyeOrbit" x1="16%" y1="55%" x2="86%" y2="45%">
-      <stop offset="0" stop-color="#5E46FF"/>
-      <stop offset="45%" stop-color="#111111"/>
-      <stop offset="100%" stop-color="#99CC00"/>
-    </linearGradient>
-  </defs>
-  <path d="M116 512C280 292 744 292 908 512 744 732 280 732 116 512Z" fill="none" stroke="url(#favEyeOrbit)" stroke-width="56" stroke-linecap="round"/>
-  <path d="M504 392C625 366 701 443 680 555 661 657 559 700 476 650" fill="none" stroke="#111111" stroke-width="40" stroke-linecap="round"/>
-  <g stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round">
-    <path d="M512 430 614 485 512 542 410 485Z" fill="#111111"/>
-    <path d="M410 485 512 542 512 654 410 596Z" fill="#5E46FF"/>
-    <path d="M512 542 614 485 614 596 512 654Z" fill="#99CC00"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" role="img" aria-label="Ways of Seeing"><rect x="-200.0" y="-200.0" width="400.0" height="400.0" rx="88" fill="#060914"/><g fill="#EDEAE2"><path fill-rule="evenodd" d="M0 -164.5L142.5 -82.3L142.5 82.3L0 164.5L-142.5 82.3L-142.5 -82.3ZM0 -128.7L111.5 -64.4L111.5 64.4L0 128.7L-111.5 64.4L-111.5 -64.4Z"/><path fill-rule="evenodd" d="M0 -95.3L-82.5 -47.6L-82.5 47.6L0 95.3L82.5 47.6L82.5 -47.6L0 -95.3ZM0 -56.5L22.84 -16.94L52.18 -33.88L32.62 0L52.18 33.88L22.84 16.94L0 56.5L-22.84 16.94L-52.18 33.88L-32.62 0L-52.18 -33.88L-22.84 -16.94L0 -56.5ZM0 -43.5L-17.21 -13.69L0 -3.75L17.21 -13.69L0 -43.5ZM-34.42 -16.12L-28.87 -6.5L-26.09 -11.31L-34.42 -16.12ZM34.42 -16.12L26.09 -11.31L28.87 -6.5L34.42 -16.12ZM-20.46 -8.06L-25.12 0L-20.46 8.06L-6.5 0L-20.46 -8.06ZM20.46 -8.06L6.5 0L20.46 8.06L25.12 0L20.46 -8.06ZM0 3.75L-17.21 13.69L0 43.5L17.21 13.69L0 3.75ZM-28.87 6.5L-34.42 16.12L-26.09 11.31L-28.87 6.5ZM28.87 6.5L26.09 11.31L34.42 16.12L28.87 6.5Z"/></g></svg>
